@@ -1,4 +1,4 @@
-![hsr_ticket 首圖](docs/hero.svg)
+![hsr_ticket 首圖](docs/banner.svg)
 
 # hsr_ticket
 
@@ -8,7 +8,7 @@
 
 ## 它做了什麼
 
-![四個步驟](docs/flow.svg)
+![四個步驟](docs/steps.svg)
 
 | 步驟 | 誰做 | 說明 |
 | :-: | --- | --- |
@@ -31,7 +31,7 @@
 
 ## 給家人用：下載 exe（Windows）
 
-![下載與使用](docs/download.svg)
+![下載與使用](docs/get-started.svg)
 
 不用裝 Python。電腦上要有 Google Chrome。
 
@@ -160,9 +160,9 @@ python -m unittest discover -s tests -v
 │       ├── build-exe.yml       打包 exe
 │       └── tests.yml           自動測試
 ├── docs
-│   ├── hero.svg
-│   ├── flow.svg
-│   ├── download.svg
+│   ├── banner.svg
+│   ├── steps.svg
+│   ├── get-started.svg
 │   ├── window.png
 │   └── cheat_sheet.png
 └── tests
