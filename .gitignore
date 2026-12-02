@@ -1,0 +1,9 @@
+logs/
+__pycache__/
+# Holds the ID number, phone and email. Never commit it.
+.env/
+settings.ini
+captcha_debug.png
+build/
+dist/
+*.spec

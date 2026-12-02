@@ -1,0 +1,77 @@
+# Build hsr_ticket.exe on Windows with PyInstaller.
+# - Push to main, or a pull request: builds the exe and checks that it starts.
+#   The exe is kept as a downloadable artifact of that run. No Release is made.
+# - Push a tag that starts with "v" (for example v1.0.0): also attaches the exe
+#   and its SHA-256 checksum to a GitHub Release of the same name.
+# - "Run workflow" button on the Actions page: same as a push to main.
+#
+# Each action is pinned to an exact commit, so a changed tag cannot swap the
+# code that runs here. Dependabot (.github/dependabot.yml) proposes updates.
+name: Build exe
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+# Jobs can only read the repository unless they ask for more below.
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r requirements-build.txt
+
+      - name: Build
+        run: pyinstaller --onefile --name hsr_ticket book_hsr.py
+
+      - name: Check that the exe starts
+        run: dist\hsr_ticket.exe --help
+
+      - name: Write the SHA-256 checksum
+        shell: pwsh
+        run: |
+          $hash = (Get-FileHash dist\hsr_ticket.exe -Algorithm SHA256).Hash.ToLower()
+          "$hash  hsr_ticket.exe" | Out-File -Encoding ascii dist\hsr_ticket.exe.sha256
+          Get-Content dist\hsr_ticket.exe.sha256
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: hsr_ticket
+          path: |
+            dist/hsr_ticket.exe
+            dist/hsr_ticket.exe.sha256
+          if-no-files-found: error
+
+  release:
+    # Only this job may write to the repository, and it only runs for version tags.
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: hsr_ticket
+
+      - name: Publish the Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" hsr_ticket.exe hsr_ticket.exe.sha256 \
+            --repo "$GITHUB_REPOSITORY" --title "$TAG" --generate-notes

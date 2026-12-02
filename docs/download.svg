@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="t d">
+  <title id="t">下載與使用</title>
+  <desc id="d">Four steps for a family member: download the exe, double-click it and pass the Windows warning, fill in the window, follow the cheat sheet on the booking page.</desc>
+  <defs>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'Noto Sans TC', 'Noto Sans CJK TC', monospace; }
+      .title { font-size: 23px; font-weight: 700; fill: #F4EFE6; }
+      .code  { font-size: 14px; fill: #F4EFE6; }
+      .note  { font-size: 15px; fill: #AEB7CF; }
+      .num   { font-size: 18px; font-weight: 700; fill: #1B2540; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F4EFE6"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="430" rx="28" fill="#1B2540"/>
+
+  <text x="50" y="62" class="serif" font-size="30" font-weight="700" fill="#F4EFE6">下載與使用</text>
+  <text x="50" y="92" class="sans" font-size="17" fill="#AEB7CF">不用裝 Python，用平常的瀏覽器就可以</text>
+
+  <g stroke="#F4EFE6" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <line x1="258" y1="245" x2="276" y2="245"/>
+    <line x1="488" y1="245" x2="506" y2="245"/>
+    <line x1="718" y1="245" x2="736" y2="245"/>
+  </g>
+
+  <g>
+    <rect x="50" y="120" width="205" height="250" rx="20" fill="#2B3A63"/>
+    <circle cx="86" cy="156" r="19" fill="#7FA8D9"/>
+    <text x="86" y="162" text-anchor="middle" class="sans num">1</text>
+    <text x="116" y="164" class="serif title">下載</text>
+    <circle cx="152.5" cy="245" r="40" fill="#7FA8D9"/>
+    <g stroke="#1B2540" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M152.5 223 V251"/>
+      <path d="M139.5 239 L152.5 253 L165.5 239"/>
+      <path d="M134.5 267 H170.5"/>
+    </g>
+    <text x="152.5" y="324" text-anchor="middle" class="sans note">到 Releases 頁面</text>
+    <text x="152.5" y="347" text-anchor="middle" class="mono code">hsr_ticket.exe</text>
+  </g>
+  <g>
+    <rect x="280" y="120" width="205" height="250" rx="20" fill="#4A3B5C"/>
+    <circle cx="316" cy="156" r="19" fill="#F2B55C"/>
+    <text x="316" y="162" text-anchor="middle" class="sans num">2</text>
+    <text x="346" y="164" class="serif title">按兩下</text>
+    <rect x="322.5" y="207" width="120" height="76" rx="8" fill="#7FA8D9"/>
+    <rect x="322.5" y="207" width="120" height="16" rx="8" fill="#F4EFE6"/>
+    <rect x="322.5" y="215" width="120" height="8" fill="#F4EFE6"/>
+    <path d="M352.5 233 L368.5 227 L384.5 233 V249 Q384.5 263 368.5 271 Q352.5 263 352.5 249 Z" fill="#1B2540"/>
+    <rect x="394.5" y="255" width="38" height="16" rx="4" fill="#F0703A"/>
+    <rect x="394.5" y="233" width="38" height="5" rx="2.5" fill="#1B2540" opacity="0.7"/>
+    <rect x="394.5" y="243" width="26" height="5" rx="2.5" fill="#1B2540" opacity="0.7"/>
+    <text x="382.5" y="324" text-anchor="middle" class="sans note">跳出藍色警告時，按</text>
+    <text x="382.5" y="347" text-anchor="middle" class="sans note">其他資訊 → 仍要執行</text>
+  </g>
+  <g>
+    <rect x="510" y="120" width="205" height="250" rx="20" fill="#24454F"/>
+    <circle cx="546" cy="156" r="19" fill="#6FC2A8"/>
+    <text x="546" y="162" text-anchor="middle" class="sans num">3</text>
+    <text x="576" y="164" class="serif title">填視窗</text>
+    <rect x="552.5" y="207" width="120" height="76" rx="8" fill="#F4EFE6"/>
+    <rect x="552.5" y="207" width="120" height="16" rx="8" fill="#F4EFE6"/>
+    <rect x="552.5" y="215" width="120" height="8" fill="#F4EFE6"/>
+    <rect x="566.5" y="233" width="34" height="6" rx="3" fill="#AEB7CF"/><rect x="606.5" y="229" width="52" height="13" rx="3" fill="#1B2540" stroke="#F4EFE6" stroke-width="1.5"/>
+    <rect x="566.5" y="251" width="34" height="6" rx="3" fill="#AEB7CF"/><rect x="606.5" y="247" width="52" height="13" rx="3" fill="#1B2540" stroke="#F4EFE6" stroke-width="1.5"/>
+    <rect x="626.5" y="265" width="34" height="12" rx="4" fill="#F0703A"/>
+    <text x="612.5" y="324" text-anchor="middle" class="sans note">選班次、填訂票人</text>
+    <text x="612.5" y="347" text-anchor="middle" class="sans note">按「開始」</text>
+  </g>
+  <g>
+    <rect x="740" y="120" width="205" height="250" rx="20" fill="#3A3357"/>
+    <circle cx="776" cy="156" r="19" fill="#F0703A"/>
+    <text x="776" y="162" text-anchor="middle" class="sans num">4</text>
+    <text x="806" y="164" class="serif title">照小抄做</text>
+    <rect x="782.5" y="207" width="120" height="76" rx="8" fill="#1B2540"/>
+    <rect x="782.5" y="207" width="120" height="16" rx="8" fill="#F4EFE6"/>
+    <rect x="782.5" y="215" width="120" height="8" fill="#F4EFE6"/>
+    <circle cx="792.5" cy="215" r="3" fill="#F0703A"/>
+    <circle cx="802.5" cy="215" r="3" fill="#F2B55C"/>
+    <rect x="794.5" y="233" width="56" height="20" rx="4" fill="#24454F"/>
+    <text x="822.5" y="248" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#F4EFE6">7K3P</text>
+    <rect x="794.5" y="259" width="96" height="16" rx="4" fill="none" stroke="#F4EFE6" stroke-width="2"/>
+    <rect x="800.5" y="263" width="2.5" height="8" fill="#F0703A"/>
+    <text x="842.5" y="324" text-anchor="middle" class="sans note">網頁會自己打開</text>
+    <text x="842.5" y="347" text-anchor="middle" class="sans note">照小抄一步一步做</text>
+  </g>
+
+  <text x="500" y="404" text-anchor="middle" class="sans note">填過的資料會記在 exe 旁邊，下次打開就是上次填的。</text>
+</svg>
