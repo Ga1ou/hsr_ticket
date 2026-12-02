@@ -1,4 +1,4 @@
-![hsr_ticket 首圖](docs/banner.svg)
+![hsr_ticket 首圖](docs/cheat-sheet-banner.svg)
 
 # hsr_ticket
 
@@ -160,7 +160,7 @@ python -m unittest discover -s tests -v
 │       ├── build-exe.yml       打包 exe
 │       └── tests.yml           自動測試
 ├── docs
-│   ├── banner.svg
+│   ├── cheat-sheet-banner.svg
 │   ├── steps.svg
 │   ├── get-started.svg
 │   ├── window.png
