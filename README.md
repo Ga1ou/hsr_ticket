@@ -2,6 +2,8 @@
 
 # hsr_ticket
 
+> **English summary.** A helper for booking Taiwan High Speed Rail tickets on Windows. You choose the stations, the date, the earliest departure time and the number of tickets in a window. The tool then opens the booking page in your default browser and shows a cheat sheet that stays on top: it lists what to choose and has one-click copy buttons for your ID number, phone and email. It does not control the browser, so picking the train, typing the verification code and paying are done by you. The release has a standalone exe built by GitHub Actions, and the unit tests run on every push.
+
 高鐵訂票小幫手：在視窗選好車站、日期、時間，程式用你平常的瀏覽器打開高鐵訂票網頁，並在旁邊放一張小抄，上面寫著要選什麼，還有一鍵複製身分證字號、手機、Email 的按鈕。
 
 > 程式只開網頁和顯示小抄，不控制瀏覽器。選車站、輸入驗證碼、挑車次、按「完成訂位」、付款都由你本人做。
